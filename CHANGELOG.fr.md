@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a6d2fcee71b286a21aaae4619c8749ff079d235a49a687c1598e3007bc7b84b2 -->
+<!-- phil-dev source-sha256=1231b1e5a354d8fc897e6be522ea60d6c796ff7a1b482404337d4b927057cd6a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `tilttek/pbp` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-29
+
+Un magasin de l'application garde `Scene::$summary`.
+
+### Ajouté
+
+- `PlayByPost::summarize()`, `Scene::$summary` et `Scene::summarized()` : où en est l'histoire d'une scène, en 2 000
+  octets au plus, écrit par le meneur et lu par toute la scène. Une scène archivée peut aussi avoir son résumé, et
+  `openScene()` prend celui d'une nouvelle scène.
 
 ## 0.2.2-alpha - 2026-12-26
 
